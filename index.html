@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>For Mom</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#hero">Skip to main content</a>
+  <header class="mini-nav" aria-label="Section navigation">
+    <div class="nav-brand" aria-hidden="true">For Mom</div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#her-things">Her Things</a></li>
+        <li><a href="#her-kids">Her Kids</a></li>
+        <li><a href="#memory-shelf">Memory Shelf</a></li>
+        <li><a href="#music">Music</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="hero" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="eyebrow" aria-hidden="true">Día de los Muertos inspired</p>
+        <h1>For Mom</h1>
+        <p class="subtitle">A place for what matters most.</p>
+        <div class="letter">
+          <p>I didn't have money for gifts this year, but I do have the ability to build things. I made this so our memories have a home we can add to whenever we want. You deserve a space that holds your stories, your humor, and the ways you keep us together. I will keep layering in more as we remember. Thank you for the way you move through the world.</p>
+        </div>
+      </div>
+      <div class="hero-motif" aria-hidden="true">
+        <svg viewBox="0 0 120 140" role="presentation">
+          <path d="M60 10 L90 40 L60 70 L30 40 Z" class="motif-line"/>
+          <path d="M60 70 L95 105 L60 130 L25 105 Z" class="motif-line"/>
+          <circle cx="60" cy="40" r="4" class="motif-dot"/>
+          <circle cx="60" cy="100" r="4" class="motif-dot"/>
+        </svg>
+      </div>
+    </div>
+    <div class="scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="cue-line"></div>
+    </div>
+  </main>
+
+  <section id="her-things" class="section">
+    <div class="section-heading">
+      <h2>You</h2>
+      <p>Pieces of what you love, held gently.</p>
+      <div class="carousel-actions">
+        <button class="button ghost small circle" type="button" data-scroll-target="things-feed" data-dir="prev" aria-label="Previous thing">‹</button>
+        <button class="button ghost small circle" type="button" data-scroll-target="things-feed" data-dir="next" aria-label="Next thing">›</button>
+      </div>
+    </div>
+    <div class="things-feed" id="things-feed">
+      <article class="thing-card">
+        <h3>Nursing</h3>
+        <p>You went to nursing school while putting one kid through college and raising two others at home. By every measurable standard, that should not have been possible. The world was not built to make that outcome likely, especially for a single mother. And yet here you are, with a B.S. in nursing, showing up for your patients day after day. Even in environments that make the work harder than it needs to be, you continue to do it well. Nothing can understate how proud all of us are of you.</p>
+      </article>
+      <article class="thing-card">
+        <h3>Tattoos</h3>
+        <p>Ink that carries stories and reminders only you can tell.</p>
+      </article>
+      <article class="thing-card">
+        <h3>Día de los Muertos</h3>
+        <p>You keep those who came before us present at the table, not just once a year.</p>
+      </article>
+      <article class="thing-card">
+        <h3>Arts and Crafts</h3>
+        <p>You make beauty from scraps and keep your hands moving with intention.</p>
+      </article>
+      <article class="thing-card">
+        <h3>Music</h3>
+        <p>The playlists, the sing-alongs, and the way music resets the room.</p>
+      </article>
+      <article class="thing-card">
+        <h3>Family</h3>
+        <p>You hold everyone together even when the rest of us are messy.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="her-kids" class="section">
+    <div class="section-heading">
+      <h2>Her Kids</h2>
+      <p>Each of us, stitched together by you.</p>
+      <div class="carousel-actions">
+        <button class="button ghost small circle" type="button" data-scroll-target="kid-feed" data-dir="prev" aria-label="Previous kid post">‹</button>
+        <button class="button ghost small circle" type="button" data-scroll-target="kid-feed" data-dir="next" aria-label="Next kid post">›</button>
+        <button class="button secondary small" type="button" data-open-post data-section="kids">Add a kid post</button>
+      </div>
+    </div>
+    <div class="post-feed" data-kid-feed id="kid-feed" aria-live="polite">
+      <div class="empty-state">No posts yet. Add one to begin.</div>
+    </div>
+  </section>
+
+  <section id="memory-shelf" class="section">
+    <div class="section-heading">
+      <h2>Memory Shelf</h2>
+      <p>Moments to keep adding over time.</p>
+    </div>
+    <div class="memory-actions">
+      <div class="carousel-actions">
+        <button class="button ghost small circle" type="button" data-scroll-target="memory-feed" data-dir="prev" aria-label="Previous memory">‹</button>
+        <button class="button ghost small circle" type="button" data-scroll-target="memory-feed" data-dir="next" aria-label="Next memory">›</button>
+      </div>
+      <button class="button" data-open-post data-section="memory" type="button">Add a post</button>
+      <noscript><p class="nojs">Adding posts requires JavaScript.</p></noscript>
+    </div>
+    <div class="post-feed" data-memory-feed id="memory-feed" aria-live="polite">
+      <div class="empty-state">No posts yet. Add one to begin.</div>
+    </div>
+  </section>
+
+  <section id="music" class="section music-section">
+    <div class="section-heading">
+      <h2>Quiet Music</h2>
+      <p>A track we can turn on when we want to sit with this page.</p>
+    </div>
+    <div class="music-controls">
+      <button class="button secondary" type="button" data-enable-music>Enable music</button>
+      <div class="audio-wrapper" data-audio-wrapper hidden>
+        <audio controls preload="none" src="assets/song.mp3" aria-label="Family song" data-audio-player></audio>
+        <p class="audio-message" data-audio-message aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+  <div class="memory-form-overlay" data-post-overlay aria-hidden="true">
+    <div class="memory-form" role="dialog" aria-modal="true" aria-labelledby="memory-form-title">
+      <div class="overlay-header">
+        <h3 id="memory-form-title">Add a post</h3>
+        <button class="close-button" type="button" data-close-post aria-label="Close form">x</button>
+      </div>
+      <form data-post-form>
+        <label>
+          Section
+          <select name="section" data-post-section>
+            <option value="memory">Memory Shelf</option>
+            <option value="kids">Her Kids</option>
+          </select>
+        </label>
+        <label>
+          Kid / Person
+          <input type="text" name="kid" required placeholder="Name">
+        </label>
+        <label>
+          Title
+          <input type="text" name="title" required placeholder="Post title">
+        </label>
+        <label>
+          Date
+          <input type="text" name="date" required placeholder="Year or date">
+        </label>
+        <label>
+          Description
+          <textarea name="description" rows="3" required placeholder="A few sentences"></textarea>
+        </label>
+        <label class="file-label">
+          Photo (optional)
+          <input type="file" accept="image/*" data-post-photo>
+        </label>
+        <div class="form-actions">
+          <button class="button" type="submit">Save post</button>
+          <button class="button ghost" type="button" data-close-post>Cancel</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="photo-viewer" data-photo-viewer aria-hidden="true">
+    <div class="photo-viewer-inner">
+      <button class="close-button" type="button" data-close-photo aria-label="Close photo">x</button>
+      <img data-viewer-image alt="">
+      <p class="viewer-caption" data-viewer-caption></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="motif-line-row" aria-hidden="true">
+      <span class="motif-line-short"></span>
+      <span class="motif-dot"></span>
+      <span class="motif-line-short"></span>
+    </div>
+    <p>Made with care so our memories have a home.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
